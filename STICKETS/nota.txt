@@ -1,0 +1,31 @@
+<table class="table table-hover table-borderless">
+          <thead>
+             <tr>
+                <th scope="col">id</th>
+                <th scope="col">nombre</th>
+                <th scope="col">apellido</th>
+                <th scope="col">correo</th>
+                <th scope="col">categoria</th>
+                <th scope="col">descripcion</th>
+                
+             </tr>
+          </thead>
+
+          <tbody>
+                <?php if ($resultado->num_rows > 0): ?>
+                    <?php while($fila = $resultado->fetch_assoc()): ?>
+                       <tr>
+                            <td><?php echo $fila['id']; ?></td>
+                            <td><?php echo $fila['nombre']; ?></td>
+                            <td><?php echo $fila['apellido']; ?></td>
+                            <td><?php echo $fila['correo']; ?></td>
+                            <td><?php echo $fila['categoria']; ?></td>
+                            <td><?php echo $fila['descripcion']; ?></td>
+                        </tr>
+
+                    <?php endwhile; ?>
+                <?php else: ?>
+                    <tr> <td colspan="6">No hay tickets registrados.</td> </tr>
+                <?php endif; ?>
+          </tbody>
+        </table>

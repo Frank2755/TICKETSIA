@@ -1,0 +1,15 @@
+[2026-12-16 23:37:55] PARA: ana.prueba@example.com | ASUNTO: Ticket #9 recibido: Prueba de texto muy largo en tabla
+Hola Ana Prueba,
+Tu ticket #9 fue registrado con éxito.
+Código de seguimiento: 692853b3b7a3da81d23d42f7348897ba
+Puedes consultarlo en seguimiento.php?id=9&token=692853b3b7a3da81d23d42f7348897ba
+------------------------------------------------------------
+[2026-12-16 23:37:56] PARA: ana.prueba@example.com | ASUNTO: Re: [Ticket #9] Prueba de texto muy largo en tabla
+Hola Ana,
+
+Administrador Soporte respondió a tu ticket #9:
+
+Respuesta publica de prueba para invitado.
+
+Ver conversación completa en: seguimiento.php?id=9&token=692853b3b7a3da81d23d42f7348897ba
+------------------------------------------------------------
